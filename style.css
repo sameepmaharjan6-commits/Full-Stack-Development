@@ -1,0 +1,210 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #eeeeee;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    color: #333;
+}
+
+/* Navigation - Flexbox */
+nav {
+    background-color: #333;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #bbbbbb;
+}
+
+/* Main Layout - CSS Grid */
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+}
+
+/* Welcome */
+.welcome {
+    background-color: #f3f3f3;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Courses - Flexbox */
+.course-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course {
+    flex: 1 1 200px;
+    background-color: #f3f3f3;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.course img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.course figure {
+    text-align: center;
+}
+
+.course figcaption {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Resources - Flexbox */
+.resource-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.resource {
+    flex: 1 1 200px;
+    background-color: #f3f3f3;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.resource img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Multimedia */
+video {
+    max-width: 600px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+audio {
+    width: 100%;
+    max-width: 400px;
+}
+
+#multimedia article {
+    margin-bottom: 20px;
+}
+
+/* Sidebar */
+aside {
+    background-color: #f3f3f3;
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+/* About */
+#about {
+    background-color: #f3f3f3;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tablet Responsive Design */
+@media screen and (max-width: 768px) {
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .course-container {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .course-container,
+    .resource-container {
+        flex-direction: column;
+    }
+
+    .course,
+    .resource {
+        width: 100%;
+    }
+}
